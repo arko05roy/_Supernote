@@ -112,7 +112,7 @@ export default function Home() {
             keysToSync.forEach((key) => {
                 const value = localStorage.getItem(key);
                 if (value) {
-                    document.cookie = `${key}=${value}; path=/; max-age=3600; secure; samesite=Strict`;
+                    document.cookie = `${key}=${value}; path=/; max-age=3600; secure; samesite=None`;
                 }
             });
             router.push('starting');
