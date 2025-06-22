@@ -5,7 +5,7 @@ dotenv.config();
 const civicConfig = {
   clientId: process.env.CIVIC_CLIENT_ID,
   // Note: We use process.env.PORT which should be set in your .env file
-  redirectUrl: `http://localhost:${process.env.PORT}/auth/callback`,
+  redirectUrl: `${process.env.BACKEND_URL}/auth/callback`,
   postLogoutRedirectUrl: process.env.FRONTEND_URL,
 };
 
