@@ -1,4 +1,4 @@
-"use client";
+"use client"
 
 import React, { useState, useCallback, useEffect, use, useRef } from "react";
 import {
