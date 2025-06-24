@@ -97,13 +97,30 @@ NEXT_PUBLIC_BACKEND_URL=http://localhost:5000
 
 ## 🖼️ Screenshots
 
-> *Add your screenshots or GIFs here:*
->
-> * Landing page
-> * Graph canvas
-> * Idea detail view
-> * Feed & grant request modal
-> * Synthesize editor
+<p align="center">
+  <img src="./screenshots/landing.png" width="45%" />
+  <img src="./screenshots/starting.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/idea.png" width="45%" />
+  <img src="./screenshots/variations.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/graph.png" width="45%" />
+  <img src="./screenshots/stealth%20pitch%20confirm.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/stealth%20pitch.png" width="45%" />
+  <img src="./screenshots/feedback.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="./screenshots/synthesis.png" width="45%" />
+  <img src="./screenshots/feed.png" width="45%" />
+</p>
 
 ---
 
