@@ -141,7 +141,7 @@ export default function Home() {
                     }}
                 />
             </BackgroundLines>
-            <div className="flex flex-col gap-4">
+            {/* <div className="flex flex-col gap-4">
                 <MarqueeAnimation
                     direction="left"
                     baseVelocity={-1}
@@ -156,7 +156,7 @@ export default function Home() {
                 >
                     TEAM SUPERNOTE
                 </MarqueeAnimation>
-            </div>
+            </div> */}
             <Features
                 progressGradientLight="bg-gradient-to-r from-sky-400 to-sky-500"
                 progressGradientDark="bg-gradient-to-r from-sky-300 to-sky-400"
